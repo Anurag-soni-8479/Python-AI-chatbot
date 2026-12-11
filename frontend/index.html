@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -159,14 +159,12 @@
             height: 72px;
             margin: auto auto 20px;
             border-radius: 50%;
-            background: radial-gradient(
-                circle at 35% 25%,
-                #ffffff,
-                #cf8cff 15%,
-                #8a32bd 45%,
-                #3021a5 75%,
-                #080c29
-            );
+            background: radial-gradient(circle at 35% 25%,
+                    #ffffff,
+                    #cf8cff 15%,
+                    #8a32bd 45%,
+                    #3021a5 75%,
+                    #080c29);
             box-shadow:
                 0 0 25px #a94bdb,
                 0 0 65px #67228a;
@@ -174,8 +172,15 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
         }
 
         .welcome h1 {
@@ -388,294 +393,286 @@
 
 <body>
 
-<div class="app">
+    <div class="app">
 
-    <aside class="sidebar">
+        <aside class="sidebar">
 
-        <div class="logo">✦ My AI</div>
+            <div class="logo">✦ My AI</div>
 
-        <button class="new-chat" onclick="newChat()">
-            ＋ New Chat
-        </button>
+            <button class="new-chat" onclick="newChat()">
+                ＋ New Chat
+            </button>
 
-        <div class="section-title">FEATURES</div>
+            <div class="section-title">FEATURES</div>
 
-        <div class="nav-item">◉ Chat</div>
-        <div class="nav-item">▣ Archived</div>
-        <div class="nav-item">▤ Library</div>
+            <div class="nav-item">◉ Chat</div>
+            <div class="nav-item">▣ Archived</div>
+            <div class="nav-item">▤ Library</div>
 
-        <div class="section-title">WORKSPACE</div>
+            <div class="section-title">WORKSPACE</div>
 
-        <div class="nav-item">✧ AI Assistant</div>
-        <div class="nav-item">▧ Image Generator</div>
-        <div class="nav-item">▤ AI Presentation</div>
+            <div class="nav-item">✧ AI Assistant</div>
+            <div class="nav-item">▧ Image Generator</div>
+            <div class="nav-item">▤ AI Presentation</div>
 
-        <div class="sidebar-bottom">
-            <h4>✦ Your AI Workspace</h4>
-            <p>
-                Your personal AI assistant is ready
-                to help you create something amazing.
-            </p>
-        </div>
-
-    </aside>
-
-    <main class="main">
-
-        <header class="topbar">
-
-            <div class="model-name">
-                Gemini AI⌄
+            <div class="sidebar-bottom">
+                <h4>✦ Your AI Workspace</h4>
+                <p>
+                    Your personal AI assistant is ready
+                    to help you create something amazing.
+                </p>
             </div>
 
-            <div class="top-actions">
-                <button class="top-button">Configuration ⚙</button>
-                <button class="top-button" onclick="exportChat()">
-                    Export ↗
-                </button>
-            </div>
+        </aside>
 
-        </header>
+        <main class="main">
 
-        <section class="workspace">
+            <header class="topbar">
 
-            <div class="welcome" id="welcome">
-                <div class="orb"></div>
-                <h1>Ready to Create Something New?</h1>
-            </div>
+                <div class="model-name">
+                    Gemini AI⌄
+                </div>
 
-            <div id="chat-box"></div>
-
-            <div class="composer-area">
-
-                <div class="suggestions">
-                    <button class="suggestion"
-                        onclick="useSuggestion('Help me brainstorm an idea')">
-                        ✧ Brainstorm
-                    </button>
-
-                    <button class="suggestion"
-                        onclick="useSuggestion('Help me make a plan')">
-                        ▤ Make a plan
-                    </button>
-
-                    <button class="suggestion"
-                        onclick="useSuggestion('Explain a difficult topic')">
-                        ◉ Explain
+                <div class="top-actions">
+                    <button class="top-button">Configuration ⚙</button>
+                    <button class="top-button" onclick="exportChat()">
+                        Export ↗
                     </button>
                 </div>
 
-                <div class="composer">
+            </header>
 
-                    <textarea
-                        id="message"
-                        placeholder="✦ Ask anything..."
-                        rows="2"
-                        onkeydown="handleKey(event)"
-                    ></textarea>
+            <section class="workspace">
 
-                    <div class="composer-footer">
-                        <span class="composer-label">
-                            ✧ Your AI Assistant
-                        </span>
+                <div class="welcome" id="welcome">
+                    <div class="orb"></div>
+                    <h1>Ready to Create Something New?</h1>
+                </div>
 
-                        <button
-                            class="send-button"
-                            id="send-button"
-                            onclick="sendMessage()"
-                        >
-                            ↑
+                <div id="chat-box"></div>
+
+                <div class="composer-area">
+
+                    <div class="suggestions">
+                        <button class="suggestion" onclick="useSuggestion('Help me brainstorm an idea')">
+                            ✧ Brainstorm
                         </button>
+
+                        <button class="suggestion" onclick="useSuggestion('Help me make a plan')">
+                            ▤ Make a plan
+                        </button>
+
+                        <button class="suggestion" onclick="useSuggestion('Explain a difficult topic')">
+                            ◉ Explain
+                        </button>
+                    </div>
+
+                    <div class="composer">
+
+                        <textarea id="message" placeholder="✦ Ask anything..." rows="2"
+                            onkeydown="handleKey(event)"></textarea>
+
+                        <div class="composer-footer">
+                            <span class="composer-label">
+                                ✧ Your AI Assistant
+                            </span>
+
+                            <button class="send-button" id="send-button" onclick="sendMessage()">
+                                ↑
+                            </button>
+                        </div>
+
                     </div>
 
                 </div>
 
-            </div>
+                <div class="features" id="features">
 
-            <div class="features" id="features">
+                    <div class="feature-card">
+                        <div>✧</div>
+                        <h4>Creative Assistant</h4>
+                        <p>Explore ideas and create something new with AI.</p>
+                    </div>
 
-                <div class="feature-card">
-                    <div>✧</div>
-                    <h4>Creative Assistant</h4>
-                    <p>Explore ideas and create something new with AI.</p>
+                    <div class="feature-card">
+                        <div>▤</div>
+                        <h4>Smart Answers</h4>
+                        <p>Get helpful answers to your questions instantly.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div>⌘</div>
+                        <h4>Dev Assistant</h4>
+                        <p>Get help with coding and technical problems.</p>
+                    </div>
+
                 </div>
 
-                <div class="feature-card">
-                    <div>▤</div>
-                    <h4>Smart Answers</h4>
-                    <p>Get helpful answers to your questions instantly.</p>
-                </div>
+            </section>
 
-                <div class="feature-card">
-                    <div>⌘</div>
-                    <h4>Dev Assistant</h4>
-                    <p>Get help with coding and technical problems.</p>
-                </div>
+        </main>
 
-            </div>
+    </div>
 
-        </section>
+    <script>
+        const API_BASE_URL = "https://python-ai-chatbot-dskd.onrender.com";
 
-    </main>
+        let conversationId = null;
+        let isSending = false;
 
-</div>
+        
+        async function initializeChat() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/chat/conversations/`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({})
+                });
 
-<script>
+                if (!response.ok) {
+                    throw new Error("Could not create conversation");
+                }
 
-    let conversationId = null;
-    let isSending = false;
+                const data = await response.json();
+                conversationId = data.conversation_id;
 
-    async function initializeChat() {
-        try {
-            const response = await fetch("/api/chat/conversations/", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({})
-            });
-
-            if (!response.ok) {
-                throw new Error("Could not create conversation");
+            } catch (error) {
+                console.error("Initialization error:", error);
+                addMessage("Error", "Unable to start chat. Please refresh.");
             }
-
-            const data = await response.json();
-            conversationId = data.conversation_id;
-
-        } catch (error) {
-            console.error("Initialization error:", error);
-            addMessage("Error", "Unable to start chat. Please refresh.");
         }
-    }
 
-    async function sendMessage() {
+        async function sendMessage() {
 
-        if (isSending) return;
+            if (isSending) return;
 
-        const input = document.getElementById("message");
-        const message = input.value.trim();
+            const input = document.getElementById("message");
+            const message = input.value.trim();
 
-        if (!message || !conversationId) return;
+            if (!message || !conversationId) return;
 
-        isSending = true;
+            isSending = true;
 
-        const sendButton = document.getElementById("send-button");
-        sendButton.disabled = true;
+            const sendButton = document.getElementById("send-button");
+            sendButton.disabled = true;
 
-        addMessage("You", message);
+            addMessage("You", message);
 
-        input.value = "";
-        hideWelcome();
+            input.value = "";
+            hideWelcome();
 
-        const loading = addMessage("AI", "Thinking...");
+            const loading = addMessage("AI", "Thinking...");
 
-        try {
-            const response = await fetch("/api/chat/messages/", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    conversation_id: conversationId,
-                    message: message
-                })
-            });
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/chat/messages/`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        conversation_id: conversationId,
+                        message: message
+                    })
+                });
 
-            const data = await response.json();
+                const data = await response.json();
 
-            loading.remove();
+                loading.remove();
 
-            if (response.ok) {
-                addMessage("AI", data.assistant_response);
+                if (response.ok) {
+                    addMessage("AI", data.assistant_response);
+                } else {
+                    addMessage("Error", data.error || "Something went wrong");
+                }
+
+            } catch (error) {
+                loading.remove();
+                addMessage("Error", "Network error. Please try again.");
+                console.error(error);
+
+            } finally {
+                isSending = false;
+                sendButton.disabled = false;
+                input.focus();
+            }
+        }
+
+        function addMessage(sender, message) {
+
+            const box = document.getElementById("chat-box");
+            const item = document.createElement("div");
+
+            item.classList.add("message");
+
+            if (sender === "You") {
+                item.classList.add("user-message");
+            } else if (sender === "AI") {
+                item.classList.add("ai-message");
             } else {
-                addMessage("Error", data.error || "Something went wrong");
+                item.classList.add("error-message");
             }
 
-        } catch (error) {
-            loading.remove();
-            addMessage("Error", "Network error. Please try again.");
-            console.error(error);
+            item.textContent = message;
+            box.appendChild(item);
 
-        } finally {
-            isSending = false;
-            sendButton.disabled = false;
+            box.scrollTop = box.scrollHeight;
+
+            return item;
+        }
+
+        function hideWelcome() {
+            document.getElementById("welcome").style.display = "none";
+            document.getElementById("features").style.display = "none";
+        }
+
+        function handleKey(event) {
+            if (event.key === "Enter" && !event.shiftKey) {
+                event.preventDefault();
+                sendMessage();
+            }
+        }
+
+        function useSuggestion(text) {
+            const input = document.getElementById("message");
+            input.value = text;
             input.focus();
         }
-    }
 
-    function addMessage(sender, message) {
+        async function newChat() {
+            document.getElementById("chat-box").innerHTML = "";
+            document.getElementById("welcome").style.display = "block";
+            document.getElementById("features").style.display = "grid";
 
-        const box = document.getElementById("chat-box");
-        const item = document.createElement("div");
+            conversationId = null;
 
-        item.classList.add("message");
-
-        if (sender === "You") {
-            item.classList.add("user-message");
-        } else if (sender === "AI") {
-            item.classList.add("ai-message");
-        } else {
-            item.classList.add("error-message");
+            await initializeChat();
         }
 
-        item.textContent = message;
-        box.appendChild(item);
+        function exportChat() {
+            const messages = document.getElementById("chat-box").innerText;
 
-        box.scrollTop = box.scrollHeight;
+            if (!messages.trim()) {
+                alert("There are no messages to export.");
+                return;
+            }
 
-        return item;
-    }
+            const blob = new Blob([messages], { type: "text/plain" });
+            const url = URL.createObjectURL(blob);
 
-    function hideWelcome() {
-        document.getElementById("welcome").style.display = "none";
-        document.getElementById("features").style.display = "none";
-    }
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = "my-ai-chat.txt";
+            link.click();
 
-    function handleKey(event) {
-        if (event.key === "Enter" && !event.shiftKey) {
-            event.preventDefault();
-            sendMessage();
-        }
-    }
-
-    function useSuggestion(text) {
-        const input = document.getElementById("message");
-        input.value = text;
-        input.focus();
-    }
-
-    async function newChat() {
-        document.getElementById("chat-box").innerHTML = "";
-        document.getElementById("welcome").style.display = "block";
-        document.getElementById("features").style.display = "grid";
-
-        conversationId = null;
-
-        await initializeChat();
-    }
-
-    function exportChat() {
-        const messages = document.getElementById("chat-box").innerText;
-
-        if (!messages.trim()) {
-            alert("There are no messages to export.");
-            return;
+            URL.revokeObjectURL(url);
         }
 
-        const blob = new Blob([messages], { type: "text/plain" });
-        const url = URL.createObjectURL(blob);
+        initializeChat();
 
-        const link = document.createElement("a");
-        link.href = url;
-        link.download = "my-ai-chat.txt";
-        link.click();
-
-        URL.revokeObjectURL(url);
-    }
-
-    initializeChat();
-
-</script>
+    </script>
 
 </body>
+
 </html>
