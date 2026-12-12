@@ -173,8 +173,5 @@ LOGGING = {
 
 
 CORS_ALLOWED_ORIGINS = [
-    "https://your-frontend.vercel.app",
-]
-CORS_ALLOWED_ORIGINS = [
-    "https://YOUR-FRONTEND-URL.onrender.com",
+    "https://python-ai-chatbot-1-q477.onrender.com",
 ]
