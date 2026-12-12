@@ -175,3 +175,6 @@ LOGGING = {
 CORS_ALLOWED_ORIGINS = [
     "https://your-frontend.vercel.app",
 ]
+CORS_ALLOWED_ORIGINS = [
+    "https://YOUR-FRONTEND-URL.onrender.com",
+]
